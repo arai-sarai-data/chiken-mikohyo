@@ -1,0 +1,32 @@
+{
+ "repo": "arai-sarai-data/chiken-mikohyo",
+ "title": "臨床試験、結果は公表されたか",
+ "title_en": "Unreported Clinical Trials",
+ "short": "臨床試験、結果は公表されたか",
+ "short_en": "Unreported Clinical Trials",
+ "tagline": "終わったはずの臨床試験の結果が、登録簿にも論文にも出てこない。日本で行われた試験について、企業・大学ごとに未公表の割合を並べました。",
+ "tagline_en": "Completed clinical trials whose results never appear in the registry or in linked papers. Unreported rates by sponsor, for trials run in Japan and worldwide.",
+ "color": "#1971c2",
+ "hashtags": [
+  "臨床試験",
+  "研究公正"
+ ],
+ "langs": [
+  "ja",
+  "en"
+ ],
+ "search": {
+  "placeholder": "企業名・大学名で検索",
+  "placeholder_en": "Search"
+ },
+ "about": {
+  "what": "国際的な試験登録簿 ClinicalTrials.gov に登録された介入試験のうち、主要な完了日から一定期間が過ぎたものについて、結果が登録簿に掲載されたか、登録簿から論文（結果）がリンクされているかを調べます。",
+  "method": "未公表率＝（結果の掲載も結果論文へのリンクもない試験）÷（対象の完了試験）。主要完了日から2年以上たった試験を対象にしています。",
+  "notes": [
+   "日本の試験の多くは jRCT など国内の登録簿で結果を公表します。この版は ClinicalTrials.gov のみで判定しているため、未公表率は実際より高く出る場合があります（国内登録簿との照合は順次追加）。",
+   "論文が登録簿にリンクされていない場合は『未公表』と数えられます。",
+   "未公表であることは、不正を意味しません。"
+  ]
+ },
+ "contact": "arai-sarai-data@proton.me"
+}
