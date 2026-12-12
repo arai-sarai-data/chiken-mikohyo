@@ -13,7 +13,10 @@
  ],
  "langs": [
   "ja",
-  "en"
+  "en",
+  "zh",
+  "ko",
+  "es"
  ],
  "search": {
   "placeholder": "企業名・大学名で検索",
@@ -28,5 +31,14 @@
    "未公表であることは、不正を意味しません。"
   ]
  },
- "contact": "arai-sarai-data@proton.me"
+ "contact": "arai-sarai-data@proton.me",
+ "title_zh": "临床试验结果公开了吗",
+ "tagline_zh": "已经结束的临床试验，结果却既不在登记库也不在论文中。按申办方列出未公开比例（日本及全球）。",
+ "short_zh": "临床试验结果公开了吗",
+ "title_ko": "임상시험 결과는 공개되었나",
+ "tagline_ko": "끝난 임상시험의 결과가 등록부에도 논문에도 나오지 않는다. 의뢰자별 미공개 비율(일본・세계).",
+ "short_ko": "임상시험 결과는 공개되었나",
+ "title_es": "¿Se publicaron los resultados de los ensayos?",
+ "tagline_es": "Ensayos clínicos terminados cuyos resultados no aparecen en el registro ni en artículos vinculados. Tasa de no publicación por patrocinador, en Japón y en el mundo.",
+ "short_es": "¿Se publicaron los resultados de los ensayos?"
 }
