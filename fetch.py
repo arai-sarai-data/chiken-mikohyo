@@ -108,6 +108,8 @@ def run():
                           {"key": "jp", "label": "日本の試験", "label_en": "Japan", "type": "num", "fmt": "pct"}, {"key": "n", "label": "試験数", "label_en": "Trials", "type": "num"}]})
     ujp = sum(t["unrep"] for t in jp)
     meta = {"data_period": "主要な完了日 2010年〜%d年" % (dt.date.today().year - GRACE_YEARS),
+            "headline": "日本で行われ、終わってから%d年以上たった臨床試験の%.0f%%（%d件）は、結果が登録簿にも登録簿にリンクされた論文にも出ていません。" % (GRACE_YEARS, ujp / len(jp) * 100, ujp),
+            "headline_en": "%.0f%% of completed trials run in Japan (%d) have no results posted or linked publications." % (ujp / len(jp) * 100, ujp),
             "stats": [{"label": "日本で行われた試験の未公表率", "label_en": "Unreported (Japan)", "value": ujp / len(jp), "fmt": "pct"},
                       {"label": "未公表の試験（日本）", "label_en": "Unreported trials (Japan)", "value": ujp, "unit": "件"},
                       {"label": "調べた試験（世界）", "label_en": "Trials checked", "value": len(trials), "unit": "件"}],
